@@ -1,0 +1,137 @@
+{
+  "sections": {
+    "W-001": {
+      "side": "W",
+      "sectionNumber": 1,
+      "graveCount": 10
+    },
+    "W-002": {
+      "side": "W",
+      "sectionNumber": 2,
+      "graveCount": 10
+    }
+  },
+  "people": [
+    {
+      "fullName": "Almedie Mizell",
+      "graveId": "W-001-02",
+      "sectionId": "W-001",
+      "status": "Occupied",
+      "identityStatus": "Confirmed",
+      "birthDate": "",
+      "deathDate": "",
+      "burialDate": "",
+      "graveNumber": 2
+    },
+    {
+      "fullName": "Anderson Mizell",
+      "graveId": "W-001-03",
+      "sectionId": "W-001",
+      "status": "Occupied",
+      "identityStatus": "Confirmed",
+      "birthDate": "",
+      "deathDate": "",
+      "burialDate": "",
+      "graveNumber": 3
+    },
+    {
+      "fullName": "Arthur Glenn",
+      "graveId": "W-002-05",
+      "sectionId": "W-002",
+      "status": "Occupied",
+      "identityStatus": "Confirmed",
+      "birthDate": "",
+      "deathDate": "",
+      "burialDate": "",
+      "graveNumber": 5
+    },
+    {
+      "fullName": "Elva Glenn",
+      "graveId": "W-002-06",
+      "sectionId": "W-002",
+      "status": "Occupied",
+      "identityStatus": "Confirmed",
+      "birthDate": "",
+      "deathDate": "",
+      "burialDate": "",
+      "graveNumber": 6
+    },
+    {
+      "fullName": "Josephus Myers",
+      "graveId": "W-001-05",
+      "sectionId": "W-001",
+      "status": "Occupied",
+      "identityStatus": "Confirmed",
+      "birthDate": "",
+      "deathDate": "",
+      "burialDate": "",
+      "graveNumber": 5
+    },
+    {
+      "fullName": "Mamie Cawn",
+      "graveId": "W-002-02",
+      "sectionId": "W-002",
+      "status": "Occupied",
+      "identityStatus": "Confirmed",
+      "birthDate": "",
+      "deathDate": "",
+      "burialDate": "",
+      "graveNumber": 2
+    },
+    {
+      "fullName": "Marth Mizell",
+      "graveId": "W-001-04",
+      "sectionId": "W-001",
+      "status": "Occupied",
+      "identityStatus": "Confirmed",
+      "birthDate": "",
+      "deathDate": "",
+      "burialDate": "",
+      "graveNumber": 4
+    },
+    {
+      "fullName": "Ollie Myers",
+      "graveId": "W-001-06",
+      "sectionId": "W-001",
+      "status": "Occupied",
+      "identityStatus": "Confirmed",
+      "birthDate": "",
+      "deathDate": "",
+      "burialDate": "",
+      "graveNumber": 6
+    },
+    {
+      "fullName": "Walter Cawn",
+      "graveId": "W-002-01",
+      "sectionId": "W-002",
+      "status": "Occupied",
+      "identityStatus": "Confirmed",
+      "birthDate": "",
+      "deathDate": "",
+      "burialDate": "",
+      "graveNumber": 1
+    },
+    {
+      "fullName": "Wesley Mizell",
+      "graveId": "W-001-01",
+      "sectionId": "W-001",
+      "status": "Occupied",
+      "identityStatus": "Confirmed",
+      "birthDate": "",
+      "deathDate": "",
+      "burialDate": "",
+      "graveNumber": 1
+    },
+    {
+      "fullName": "Wesley Mizell",
+      "graveId": "W-001-07",
+      "sectionId": "W-001",
+      "status": "Occupied",
+      "identityStatus": "Confirmed",
+      "birthDate": "",
+      "deathDate": "",
+      "burialDate": "",
+      "graveNumber": 7
+    }
+  ]
+}
