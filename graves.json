@@ -1,137 +1,86 @@
 {
-  "sections": {
-    "W-001": {
-      "side": "W",
-      "sectionNumber": 1,
-      "graveCount": 10
-    },
-    "W-002": {
-      "side": "W",
-      "sectionNumber": 2,
-      "graveCount": 10
-    }
+  "cemetery": {
+    "name": "High Gate Baptist Church Cemetery",
+    "key": "hgbc_cemetery",
+    "findagraveCemeteryUrl": "https://www.findagrave.com/cemetery/2291452"
   },
   "people": [
     {
-      "fullName": "Almedie Mizell",
-      "graveId": "W-001-02",
-      "sectionId": "W-001",
-      "status": "Occupied",
-      "identityStatus": "Confirmed",
-      "birthDate": "",
-      "deathDate": "",
-      "burialDate": "",
-      "graveNumber": 2
+      "fullName": "Dale Harrison",
+      "burialSiteName": "hgbc_cemetery-2SES-3B-01",
+      "range": "2SES",
+      "lot": "3B",
+      "grave": "01",
+      "cemeterySvgId": "2SES-3B-01",
+      "birthDate": "1918-06-12",
+      "deathDate": "1988-01-29",
+      "findagraveMemorialUrl": "https://www.findagrave.com/memorial/61727577"
     },
     {
-      "fullName": "Anderson Mizell",
-      "graveId": "W-001-03",
-      "sectionId": "W-001",
-      "status": "Occupied",
-      "identityStatus": "Confirmed",
-      "birthDate": "",
-      "deathDate": "",
-      "burialDate": "",
-      "graveNumber": 3
+      "fullName": "Everett Harrison",
+      "burialSiteName": "hgbc_cemetery-2SES-1B-01",
+      "range": "2SES",
+      "lot": "1B",
+      "grave": "01",
+      "cemeterySvgId": "2SES-1B-01",
+      "birthDate": "1881-12-20",
+      "deathDate": "1966-01-23",
+      "findagraveMemorialUrl": "https://www.findagrave.com/memorial/61428954"
     },
     {
-      "fullName": "Arthur Glenn",
-      "graveId": "W-002-05",
-      "sectionId": "W-002",
-      "status": "Occupied",
-      "identityStatus": "Confirmed",
-      "birthDate": "",
-      "deathDate": "",
-      "burialDate": "",
-      "graveNumber": 5
+      "fullName": "Irma Harrison",
+      "burialSiteName": "hgbc_cemetery-2SES-3B-02",
+      "range": "2SES",
+      "lot": "3B",
+      "grave": "02",
+      "cemeterySvgId": "2SES-3B-02",
+      "birthDate": "1920-10-23",
+      "deathDate": "2008-02-03",
+      "findagraveMemorialUrl": "https://www.findagrave.com/memorial/61727630"
     },
     {
-      "fullName": "Elva Glenn",
-      "graveId": "W-002-06",
-      "sectionId": "W-002",
-      "status": "Occupied",
-      "identityStatus": "Confirmed",
-      "birthDate": "",
-      "deathDate": "",
-      "burialDate": "",
-      "graveNumber": 6
+      "fullName": "Marcella Vrabel Harrison",
+      "burialSiteName": "hgbc_cemetery-2SES-2B-02",
+      "range": "2SES",
+      "lot": "2B",
+      "grave": "02",
+      "cemeterySvgId": "2SES-2B-02",
+      "birthDate": "1916-03-26",
+      "deathDate": "2016-03-17",
+      "findagraveMemorialUrl": "https://www.findagrave.com/memorial/61428962"
     },
     {
-      "fullName": "Josephus Myers",
-      "graveId": "W-001-05",
-      "sectionId": "W-001",
-      "status": "Occupied",
-      "identityStatus": "Confirmed",
-      "birthDate": "",
-      "deathDate": "",
-      "burialDate": "",
-      "graveNumber": 5
+      "fullName": "Mary Harrison",
+      "burialSiteName": "hgbc_cemetery-2SES-1B-02",
+      "range": "2SES",
+      "lot": "1B",
+      "grave": "02",
+      "cemeterySvgId": "2SES-1B-02",
+      "birthDate": "1880-02-25",
+      "deathDate": "1961-06-27",
+      "findagraveMemorialUrl": "https://www.findagrave.com/memorial/61428950"
     },
     {
-      "fullName": "Mamie Cawn",
-      "graveId": "W-002-02",
-      "sectionId": "W-002",
-      "status": "Occupied",
-      "identityStatus": "Confirmed",
-      "birthDate": "",
-      "deathDate": "",
-      "burialDate": "",
-      "graveNumber": 2
+      "fullName": "Ronald Darwin Harrison",
+      "burialSiteName": "hgbc_cemetery-2SES-3B-03",
+      "range": "2SES",
+      "lot": "3B",
+      "grave": "03",
+      "cemeterySvgId": "2SES-3B-03",
+      "birthDate": "1942-09-08",
+      "deathDate": "1980-06-19",
+      "findagraveMemorialUrl": "https://www.findagrave.com/memorial/61428996"
     },
     {
-      "fullName": "Marth Mizell",
-      "graveId": "W-001-04",
-      "sectionId": "W-001",
-      "status": "Occupied",
-      "identityStatus": "Confirmed",
-      "birthDate": "",
-      "deathDate": "",
-      "burialDate": "",
-      "graveNumber": 4
-    },
-    {
-      "fullName": "Ollie Myers",
-      "graveId": "W-001-06",
-      "sectionId": "W-001",
-      "status": "Occupied",
-      "identityStatus": "Confirmed",
-      "birthDate": "",
-      "deathDate": "",
-      "burialDate": "",
-      "graveNumber": 6
-    },
-    {
-      "fullName": "Walter Cawn",
-      "graveId": "W-002-01",
-      "sectionId": "W-002",
-      "status": "Occupied",
-      "identityStatus": "Confirmed",
-      "birthDate": "",
-      "deathDate": "",
-      "burialDate": "",
-      "graveNumber": 1
-    },
-    {
-      "fullName": "Wesley Mizell",
-      "graveId": "W-001-01",
-      "sectionId": "W-001",
-      "status": "Occupied",
-      "identityStatus": "Confirmed",
-      "birthDate": "",
-      "deathDate": "",
-      "burialDate": "",
-      "graveNumber": 1
-    },
-    {
-      "fullName": "Wesley Mizell",
-      "graveId": "W-001-07",
-      "sectionId": "W-001",
-      "status": "Occupied",
-      "identityStatus": "Confirmed",
-      "birthDate": "",
-      "deathDate": "",
-      "burialDate": "",
-      "graveNumber": 7
+      "fullName": "William Jesse Harrison",
+      "burialSiteName": "hgbc_cemetery-2SES-2B-01",
+      "range": "2SES",
+      "lot": "2B",
+      "grave": "01",
+      "cemeterySvgId": "2SES-2B-01",
+      "birthDate": "1915-04-18",
+      "deathDate": "1944-07-23",
+      "findagraveMemorialUrl": "https://www.findagrave.com/memorial/61428960"
     }
   ]
 }
